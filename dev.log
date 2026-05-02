@@ -4,3 +4,24 @@
 
  ✓ Starting...
  ✓ Ready in 4.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 9.2s (558 modules)
+ GET / 200 in 231ms
+ GET / 200 in 51ms
+ ○ Compiling /radio ...
+ ✓ Compiled /radio in 507ms (554 modules)
+ ✓ Compiled /ministerios in 402ms (539 modules)
+ ✓ Compiled in 625ms (278 modules)
+ ✓ Compiled in 571ms (550 modules)
+ ⨯ ./components/EventsCarousel.tsx:3:1
+Module not found: Can't resolve 'embla-carousel-react'
+[0m [90m 1 |[39m [32m"use client"[39m[33m;[39m[0m
+[0m [90m 2 |[39m[0m
+[0m[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m useEmblaCarousel [36mfrom[39m [32m"embla-carousel-react"[39m[33m;[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[0m
+[0m [90m 4 |[39m [36mimport[39m [33mAutoplay[39m [36mfrom[39m [32m"embla-carousel-autoplay"[39m[33m;[39m[0m
+[0m [90m 5 |[39m [36mimport[39m { useCallback[33m,[39m useEffect[33m,[39m useState } [36mfrom[39m [32m"react"[39m[33m;[39m[0m
+[0m [90m 6 |[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ✓ Compiled in 942ms (547 modules)

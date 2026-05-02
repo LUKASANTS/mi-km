@@ -97,7 +97,7 @@ export default function EventsCarousel() {
   }, [emblaApi]);
 
   return (
-    <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-24">
+    <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 -mt-12 md:-mt-16 relative z-10">
       <div className="flex items-end justify-between gap-4 flex-wrap">
         <div>
           <p className="text-xs uppercase tracking-[0.18em] text-kerigma-blueDark font-semibold">

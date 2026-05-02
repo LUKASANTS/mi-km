@@ -41,3 +41,38 @@ Route (app)                              Size     First Load JS
 
 === BUILD DONE === 
 === GIT COMMIT === 
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'carousel.bat', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'carousel.log', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/EventsCarousel.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'dev-network.bat', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'dev.bat', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'dev.log', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'diag.bat', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'diag.log', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'firewall.log', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tunnel.bat', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tunnel.log', LF will be replaced by CRLF the next time Git touches it
+[master 1a72e87] feat(home): add events-of-the-week carousel (embla)
+ 21 files changed, 539 insertions(+)
+ create mode 100644 carousel.bat
+ create mode 100644 carousel.log
+ create mode 100644 cloudflared.exe
+ create mode 100644 components/EventsCarousel.tsx
+ create mode 100644 dev-network.bat
+ create mode 100644 dev-status.txt
+ create mode 100644 dev.bat
+ create mode 100644 dev.log
+ create mode 100644 diag-status.txt
+ create mode 100644 diag.bat
+ create mode 100644 diag.log
+ create mode 100644 firewall.log
+ create mode 100644 ipconfig.txt
+ create mode 100644 status.txt
+ create mode 100644 tunnel-status-final.txt
+ create mode 100644 tunnel-status.txt
+ create mode 100644 tunnel.bat
+ create mode 100644 tunnel.log
+=== GIT DONE === 

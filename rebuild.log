@@ -1,0 +1,39 @@
+=== 02/05/2026 17:43:08,53 === 
+=== NPM BUILD === 
+
+> mi-km@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.15
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/10) ...
+   Generating static pages (2/10) 
+   Generating static pages (4/10) 
+   Generating static pages (7/10) 
+ ✓ Generating static pages (10/10)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    10.1 kB         109 kB
+├ ○ /_not-found                          873 B            88 kB
+├ ○ /contato                             189 B          94.1 kB
+├ ○ /cultos                              189 B          94.1 kB
+├ ○ /devocional                          189 B          94.1 kB
+├ ○ /eventos                             189 B          94.1 kB
+├ ○ /ministerios                         189 B          94.1 kB
+└ ○ /radio                               189 B          94.1 kB
++ First Load JS shared by all            87.1 kB
+  ├ chunks/117-c26bbe75afd83fe7.js       31.6 kB
+  ├ chunks/fd9d1056-333f9d2ffca1f454.js  53.6 kB
+  └ other shared chunks (total)          1.89 kB
+
+
+○  (Static)  prerendered as static content
+
+=== BUILD DONE === 
+=== GIT COMMIT === 

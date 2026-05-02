@@ -8,22 +8,21 @@ export default function HomePage() {
       {/* HERO */}
       <section className="relative overflow-hidden bg-hero-gradient">
         <div className="absolute inset-0 kerigma-bg-grid opacity-60" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-16 pb-24 md:pt-24 md:pb-32">
-          <div className="grid items-center gap-12 md:grid-cols-2">
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-12 pb-20 md:pt-20 md:pb-28">
+          <div className="grid items-center gap-10 md:grid-cols-2">
             <div>
-              <span className="inline-flex items-center gap-2 rounded-full border border-kerigma-skyDark bg-white/70 px-3 py-1 text-xs font-medium text-kerigma-blueDark uppercase tracking-wider">
+              <span className="inline-flex items-center gap-2 rounded-full border border-kerigma-skyDark bg-white/70 px-3 py-1 text-[11px] font-semibold text-kerigma-blueDark uppercase tracking-[0.18em]">
                 <span className="h-1.5 w-1.5 rounded-full bg-kerigma-red" />
-                Bem-vindo à nossa casa
+                Ministério Internacional Kerigma
               </span>
-              <h1 className="mt-5 text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-kerigma-ink">
-                Ministério Internacional{" "}
-                <span className="text-kerigma-blueDark">Kerigma</span>
+              <h1 className="mt-5 text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.05] text-kerigma-ink">
+                Bem-vindo{" "}
+                <span className="text-kerigma-blueDark">em casa.</span>
               </h1>
-              <p className="mt-5 text-lg text-kerigma-muted max-w-xl">
-                Um lugar de acolhimento, encontro com Deus e propósito. Aqui sua
-                história ganha sentido — venha caminhar com a gente.
+              <p className="mt-4 text-lg text-kerigma-muted max-w-md">
+                Um lugar pra encontrar Deus, pertencer e crescer.
               </p>
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   href="/ministerios"
                   className="inline-flex items-center gap-2 rounded-full bg-kerigma-blue text-white text-sm font-semibold px-6 py-3 shadow-glow hover:bg-kerigma-blueDark transition"
@@ -42,7 +41,7 @@ export default function HomePage() {
 
             {/* Logo grande */}
             <div className="relative mx-auto md:mx-0 md:justify-self-end">
-              <div className="relative h-64 w-64 md:h-80 md:w-80">
+              <div className="relative h-56 w-56 md:h-72 md:w-72">
                 <div className="absolute inset-0 rounded-full bg-white shadow-glow" />
                 <div className="absolute inset-3 rounded-full bg-kerigma-sky/60" />
                 <div className="absolute inset-6 rounded-full overflow-hidden ring-4 ring-white shadow-soft">
@@ -50,7 +49,7 @@ export default function HomePage() {
                     src="/logo.jpeg"
                     alt="Logo MI-KM"
                     fill
-                    sizes="(min-width: 768px) 320px, 256px"
+                    sizes="(min-width: 768px) 288px, 224px"
                     className="object-cover"
                     priority
                   />
@@ -64,33 +63,52 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* DESTAQUES */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 -mt-12 md:-mt-16 relative z-10">
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          {/* Próximo culto */}
-          <article
-            id="proximo-culto"
-            className="rounded-2xl bg-card-blue border border-kerigma-skyDark/60 p-6 shadow-soft flex flex-col"
-          >
-            <div className="flex items-center gap-2 text-xs uppercase tracking-wider text-kerigma-blueDark font-semibold">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-              Próximo culto
-            </div>
-            <h3 className="mt-3 text-xl font-semibold text-kerigma-ink">
-              Domingo, 19h
-            </h3>
-            <p className="mt-1 text-sm text-kerigma-muted flex-1">
-              Culto de Celebração. Venha adorar com a gente — toda a família é
-              bem-vinda.
-            </p>
-            <Link
-              href="/cultos"
-              className="mt-4 inline-flex items-center text-sm font-semibold text-kerigma-blueDark hover:text-kerigma-blue"
-            >
-              Ver agenda completa →
-            </Link>
-          </article>
+      {/* CARROSSEL DA SEMANA — sobe pra primeira dobra */}
+      <EventsCarousel />
 
+      {/* PRÓXIMO CULTO — banner em destaque */}
+      <section
+        id="proximo-culto"
+        className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-16"
+      >
+        <article className="relative overflow-hidden rounded-3xl bg-card-blue border border-kerigma-skyDark/60 shadow-soft">
+          <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-kerigma-blueDark via-kerigma-blue to-kerigma-red" />
+          <div className="grid md:grid-cols-[1.4fr_1fr] gap-6 p-7 md:p-9 items-center">
+            <div>
+              <div className="flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-kerigma-blueDark font-semibold">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Próximo culto
+              </div>
+              <h3 className="mt-3 text-3xl md:text-4xl font-semibold text-kerigma-ink leading-tight">
+                Domingo,{" "}
+                <span className="text-kerigma-blueDark">19h</span>
+              </h3>
+              <p className="mt-2 text-kerigma-muted max-w-lg">
+                Culto de Celebração — adoração, palavra e comunhão. Toda a
+                família é bem-vinda.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3 md:justify-end">
+              <Link
+                href="/cultos"
+                className="inline-flex items-center gap-2 rounded-full bg-kerigma-blueDark text-white text-sm font-semibold px-5 py-2.5 hover:bg-kerigma-ink transition"
+              >
+                Como chegar
+              </Link>
+              <Link
+                href="/cultos"
+                className="inline-flex items-center gap-2 rounded-full border border-kerigma-blueDark/30 bg-white text-kerigma-blueDark text-sm font-semibold px-5 py-2.5 hover:bg-kerigma-sky transition"
+              >
+                Agenda completa →
+              </Link>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      {/* DESTAQUES — devocional, rádio, oração */}
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-6">
+        <div className="grid gap-5 md:grid-cols-3">
           {/* Devocional do dia */}
           <article className="rounded-2xl bg-white border border-kerigma-skyDark/60 p-6 shadow-soft flex flex-col">
             <div className="flex items-center gap-2 text-xs uppercase tracking-wider text-kerigma-blueDark font-semibold">
@@ -157,9 +175,6 @@ export default function HomePage() {
           </article>
         </div>
       </section>
-
-      {/* CARROSSEL DA SEMANA */}
-      <EventsCarousel />
 
       {/* EVENTOS DESTAQUE */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-24">
