@@ -1,0 +1,12 @@
+=== TUNNEL SETUP 02/05/2026 16:39:29,68 === 
+=== DOWNLOADING cloudflared.exe === 
+=== DOWNLOAD DONE === 
+ O volume na unidade C n∆o tem nome.
+ O N£mero de SÇrie do Volume Ç 18CF-3DE4
+
+ Pasta de C:\Users\lucas\Documents\MI-KM
+
+02/05/2026  16:39        65.846.200 cloudflared.exe
+               1 arquivo(s)     65.846.200 bytes
+               0 pasta(s)   376.986.550.272 bytes dispon°veis
+=== STARTING TUNNEL === 

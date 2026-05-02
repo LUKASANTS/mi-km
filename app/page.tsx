@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import EventsCarousel from "@/components/EventsCarousel";
 
 export default function HomePage() {
   return (
@@ -156,6 +157,9 @@ export default function HomePage() {
           </article>
         </div>
       </section>
+
+      {/* CARROSSEL DA SEMANA */}
+      <EventsCarousel />
 
       {/* EVENTOS DESTAQUE */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-24">

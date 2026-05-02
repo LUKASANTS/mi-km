@@ -1,0 +1,7 @@
+=== STOP OLD === 
+“XITO: o processo com PID 18028 foi finalizado.
+ERRO: o processo "18028" n∆o foi encontrado.
+=== IPCONFIG === 
+=== FIREWALL === 
+=== STARTING DEV ON 0.0.0.0:3000 === 
+STARTED 

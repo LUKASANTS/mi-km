@@ -1,0 +1,30 @@
+=== 02/05/2026 16:44:46,45 === 
+ 
+=== TASKLIST cloudflared === 
+
+Nome da imagem            Identifi Nome da sess∆o       Sess∆o# Uso de mem¢r
+========================= ======== ================ =========== ============
+cloudflared.exe               1156 Console                    1     26.972 K
+ 
+=== TASKLIST node === 
+
+Nome da imagem            Identifi Nome da sess∆o       Sess∆o# Uso de mem¢r
+========================= ======== ================ =========== ============
+node.exe                     19476 Console                    1         20 K
+node.exe                      2260 Console                    1         24 K
+node.exe                     11312 Console                    1     21.124 K
+node.exe                     20712 Console                    1         24 K
+node.exe                     14452 Console                    1      2.268 K
+node.exe                     20964 Console                    1      3.244 K
+node.exe                      2180 Console                    1     13.580 K
+ 
+=== NETSTAT 3000 === 
+  TCP    0.0.0.0:3000           0.0.0.0:0              LISTENING       2180
+ 
+=== LOCALHOST CHECK === 
+LOCALHOST_ERROR=O tempo limite da operaá∆o foi atingido.
+ 
+=== PUBLIC URL CHECK === 
+PUBLIC_STATUS=200 LEN=41889
+ 
+=== DONE === 
