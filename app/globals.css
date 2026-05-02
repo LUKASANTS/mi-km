@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 26, 37, 64;
+  --background-rgb: 255, 255, 255;
+}
+
+html,
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle pattern overlay used in the hero */
+.kerigma-bg-grid {
+  background-image:
+    radial-gradient(rgba(42, 111, 181, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Ring animation for the "ao vivo" rádio dot */
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.live-dot::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: rgba(215, 38, 61, 0.55);
+  animation: pulseRing 1.8s ease-out infinite;
+}
