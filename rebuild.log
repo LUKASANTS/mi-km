@@ -1,4 +1,4 @@
-=== 02/05/2026 17:43:08,53 === 
+=== 02/05/2026 17:55:16,69 === 
 === NPM BUILD === 
 
 > mi-km@0.1.0 build
@@ -19,7 +19,7 @@
    Collecting build traces ...
 
 Route (app)                              Size     First Load JS
-┌ ○ /                                    10.1 kB         109 kB
+┌ ○ /                                    10.1 kB         104 kB
 ├ ○ /_not-found                          873 B            88 kB
 ├ ○ /contato                             189 B          94.1 kB
 ├ ○ /cultos                              189 B          94.1 kB

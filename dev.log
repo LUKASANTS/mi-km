@@ -25,3 +25,154 @@ Module not found: Can't resolve 'embla-carousel-react'
 
 https://nextjs.org/docs/messages/module-not-found
  ✓ Compiled in 942ms (547 modules)
+ GET / 200 in 216ms
+ ✓ Compiled /ministerios in 212ms (281 modules)
+ ⨯ Error: Cannot find module './603.js'
+Require stack:
+- C:\Users\lucas\Documents\MI-KM\.next\server\webpack-runtime.js
+- C:\Users\lucas\Documents\MI-KM\.next\server\app\ministerios\page.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\require.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\load-components.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\build\utils.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1476:15)
+    at C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\require-hook.js:55:36
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+    at Module._load (node:internal/modules/cjs/loader:1262:25)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1576:12)
+    at mod.require (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:153:16)
+    at __webpack_require__.f.require (C:\Users\lucas\Documents\MI-KM\.next\server\webpack-runtime.js:198:28)
+    at C:\Users\lucas\Documents\MI-KM\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\lucas\Documents\MI-KM\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\lucas\Documents\MI-KM\.next\server\webpack-runtime.js:162:22)
+    at C:\Users\lucas\Documents\MI-KM\.next\server\app\ministerios\page.js:1:8296
+    at Object.<anonymous> (C:\Users\lucas\Documents\MI-KM\.next\server\app\ministerios\page.js:1:8341)
+    at Module._compile (node:internal/modules/cjs/loader:1830:14)
+    at Object..js (node:internal/modules/cjs/loader:1961:10)
+    at Module.load (node:internal/modules/cjs/loader:1553:32)
+    at Module._load (node:internal/modules/cjs/loader:1355:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1576:12)
+    at mod.require (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:153:16)
+    at requirePage (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\load-components.js:98:84
+    at async loadComponentsImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\next-server.js:709:36)
+    at async DevServer.findPageComponents (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\base-server.js:1894:24)
+    at async DevServer.renderToResponseImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\base-server.js:1946:32)
+    at async DevServer.pipeImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\base-server.js:921:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\base-server.js:817:17)
+    at async C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\router-server.js:173:21)
+    at async handleRequest (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\router-server.js:350:24)
+    at async requestHandlerImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\router-server.js:374:13)
+    at async Server.requestListener (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\lucas\\Documents\\MI-KM\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\.next\\server\\app\\ministerios\\page.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/ministerios'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /cultos in 2000ms (779 modules)
+ ✓ Compiled /devocional in 198ms (781 modules)
+ ✓ Compiled /radio in 220ms (329 modules)
+ ✓ Compiled /contato in 210ms (785 modules)
+ ✓ Compiled /eventos in 236ms (787 modules)
+ ⨯ Error: Cannot find module './603.js'
+Require stack:
+- C:\Users\lucas\Documents\MI-KM\.next\server\webpack-runtime.js
+- C:\Users\lucas\Documents\MI-KM\.next\server\app\eventos\page.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\require.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\load-components.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\build\utils.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1476:15)
+    at C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\require-hook.js:55:36
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+    at Module._load (node:internal/modules/cjs/loader:1262:25)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1576:12)
+    at mod.require (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:153:16)
+    at __webpack_require__.f.require (C:\Users\lucas\Documents\MI-KM\.next\server\webpack-runtime.js:198:28)
+    at C:\Users\lucas\Documents\MI-KM\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\lucas\Documents\MI-KM\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\lucas\Documents\MI-KM\.next\server\webpack-runtime.js:162:22)
+    at C:\Users\lucas\Documents\MI-KM\.next\server\app\page.js:1:38405
+    at Object.<anonymous> (C:\Users\lucas\Documents\MI-KM\.next\server\app\page.js:1:38449)
+    at Module._compile (node:internal/modules/cjs/loader:1830:14)
+    at Object..js (node:internal/modules/cjs/loader:1961:10)
+    at Module.load (node:internal/modules/cjs/loader:1553:32)
+    at Module._load (node:internal/modules/cjs/loader:1355:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1576:12)
+    at mod.require (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:153:16)
+    at requirePage (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\load-components.js:98:84
+    at async loadComponentsImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\next-server.js:709:36)
+    at async DevServer.findPageComponents (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\base-server.js:1894:24)
+    at async DevServer.renderToResponseImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\base-server.js:1946:32)
+    at async DevServer.pipeImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\base-server.js:921:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\base-server.js:817:17)
+    at async C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\router-server.js:173:21)
+    at async handleRequest (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\router-server.js:350:24)
+    at async requestHandlerImpl (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\router-server.js:374:13)
+    at async Server.requestListener (C:\Users\lucas\Documents\MI-KM\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\lucas\\Documents\\MI-KM\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\.next\\server\\app\\eventos\\page.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\lucas\\Documents\\MI-KM\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/'
+}
+ ✓ Compiled in 1575ms (785 modules)
+ ✓ Compiled in 256ms (467 modules)
+ ✓ Compiled in 627ms (785 modules)

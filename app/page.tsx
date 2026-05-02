@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import EventsCarousel from "@/components/EventsCarousel";
 
@@ -8,57 +7,28 @@ export default function HomePage() {
       {/* HERO */}
       <section className="relative overflow-hidden bg-hero-gradient">
         <div className="absolute inset-0 kerigma-bg-grid opacity-60" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-12 pb-20 md:pt-20 md:pb-28">
-          <div className="grid items-center gap-10 md:grid-cols-2">
-            <div>
-              <span className="inline-flex items-center gap-2 rounded-full border border-kerigma-skyDark bg-white/70 px-3 py-1 text-[11px] font-semibold text-kerigma-blueDark uppercase tracking-[0.18em]">
-                <span className="h-1.5 w-1.5 rounded-full bg-kerigma-red" />
-                Ministério Internacional Kerigma
-              </span>
-              <h1 className="mt-5 text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.05] text-kerigma-ink">
-                Bem-vindo{" "}
-                <span className="text-kerigma-blueDark">em casa.</span>
-              </h1>
-              <p className="mt-4 text-lg text-kerigma-muted max-w-md">
-                Um lugar pra encontrar Deus, pertencer e crescer.
-              </p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link
-                  href="/ministerios"
-                  className="inline-flex items-center gap-2 rounded-full bg-kerigma-blue text-white text-sm font-semibold px-6 py-3 shadow-glow hover:bg-kerigma-blueDark transition"
-                >
-                  Conheça os ministérios
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
-                </Link>
-                <Link
-                  href="#proximo-culto"
-                  className="inline-flex items-center gap-2 rounded-full border border-kerigma-blueDark/30 bg-white text-kerigma-blueDark text-sm font-semibold px-6 py-3 hover:bg-kerigma-sky transition"
-                >
-                  Próximo culto
-                </Link>
-              </div>
-            </div>
-
-            {/* Logo grande */}
-            <div className="relative mx-auto md:mx-0 md:justify-self-end">
-              <div className="relative h-56 w-56 md:h-72 md:w-72">
-                <div className="absolute inset-0 rounded-full bg-white shadow-glow" />
-                <div className="absolute inset-3 rounded-full bg-kerigma-sky/60" />
-                <div className="absolute inset-6 rounded-full overflow-hidden ring-4 ring-white shadow-soft">
-                  <Image
-                    src="/logo.jpeg"
-                    alt="Logo MI-KM"
-                    fill
-                    sizes="(min-width: 768px) 288px, 224px"
-                    className="object-cover"
-                    priority
-                  />
-                </div>
-                <span className="absolute -bottom-2 -right-2 inline-flex items-center gap-1 rounded-full bg-kerigma-red text-white text-xs font-semibold px-3 py-1.5 shadow-soft">
-                  MI-KM
-                </span>
-              </div>
-            </div>
+        <div className="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 pt-10 pb-16 md:pt-16 md:pb-20 text-center">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.05] text-kerigma-ink">
+            Bem-vindo{" "}
+            <span className="text-kerigma-blueDark">em casa.</span>
+          </h1>
+          <p className="mt-4 text-lg text-kerigma-muted max-w-md mx-auto">
+            Um lugar pra encontrar Deus, pertencer e crescer.
+          </p>
+          <div className="mt-7 flex flex-wrap gap-3 justify-center">
+            <Link
+              href="/ministerios"
+              className="inline-flex items-center gap-2 rounded-full bg-kerigma-blue text-white text-sm font-semibold px-6 py-3 shadow-glow hover:bg-kerigma-blueDark transition"
+            >
+              Conheça os ministérios
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+            </Link>
+            <Link
+              href="#proximo-culto"
+              className="inline-flex items-center gap-2 rounded-full border border-kerigma-blueDark/30 bg-white text-kerigma-blueDark text-sm font-semibold px-6 py-3 hover:bg-kerigma-sky transition"
+            >
+              Próximo culto
+            </Link>
           </div>
         </div>
       </section>
