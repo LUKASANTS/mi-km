@@ -7,11 +7,11 @@ import { useState } from "react";
 const NAV = [
   { href: "/", label: "Início", live: true },
   { href: "/ministerios", label: "Ministérios", live: true },
-  { href: "/cultos", label: "Cultos", live: false },
-  { href: "/eventos", label: "Eventos", live: false },
-  { href: "/devocional", label: "Devocional", live: false },
-  { href: "/radio", label: "Rádio", live: false },
-  { href: "/contato", label: "Contato", live: false },
+  { href: "/cultos", label: "Cultos", live: true },
+  { href: "/eventos", label: "Eventos", live: true },
+  { href: "/devocional", label: "Devocional", live: true },
+  { href: "/radio", label: "Rádio", live: true },
+  { href: "/contato", label: "Contato", live: true },
 ];
 
 export default function Header() {
@@ -67,7 +67,7 @@ export default function Header() {
 
           {/* CTA desktop */}
           <Link
-            href="/contato"
+            href="/contato#pedido-de-oracao"
             className="hidden md:inline-flex items-center gap-2 rounded-full bg-kerigma-red text-white text-sm font-medium px-4 py-2 shadow-soft hover:bg-kerigma-redDark transition"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-white" />
@@ -132,7 +132,7 @@ export default function Header() {
                 </Link>
               ))}
               <Link
-                href="/contato"
+                href="/contato#pedido-de-oracao"
                 onClick={() => setOpen(false)}
                 className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-kerigma-red text-white text-sm font-medium px-4 py-2"
               >
