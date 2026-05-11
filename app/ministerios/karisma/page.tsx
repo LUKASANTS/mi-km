@@ -187,13 +187,12 @@ export default function KarismaPage() {
           <p className="mt-2 text-sm text-kerigma-muted">
             Toda doação tem destino rastreável. Acesse o último balanço.
           </p>
-          <button
-            type="button"
-            onClick={() => alert("Relatórios em PDF chegando em breve!")}
+          <a
+            href="mailto:doar@kerigma.com.br?subject=Relat%C3%B3rio%20de%20transpar%C3%AAncia"
             className="mt-4 inline-flex items-center gap-2 rounded-full bg-kerigma-blueDark text-white text-sm font-semibold px-5 py-2.5 hover:bg-kerigma-ink transition"
           >
-            📄 Baixar relatório (PDF)
-          </button>
+            📄 Pedir relatório por e-mail
+          </a>
         </div>
       </section>
 
