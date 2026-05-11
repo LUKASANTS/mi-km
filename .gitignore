@@ -36,6 +36,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# binaries
+cloudflared.exe
+*.exe
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
