@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
+import StreakBanner from "@/components/StreakBanner";
+import FavoriteButton from "@/components/FavoriteButton";
 import { DEVOCIONAIS } from "@/lib/devocionais";
 
 export const metadata: Metadata = {
@@ -21,8 +23,20 @@ export default function DevocionalIndex() {
         description="Pequenas pausas pra alimentar a fé no meio da rotina."
       />
 
+      {/* Streak + atalho favoritos */}
+      <section className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 mt-8 grid sm:grid-cols-[1fr_auto] gap-3 items-stretch">
+        <StreakBanner />
+        <Link
+          href="/devocional/favoritos"
+          className="inline-flex items-center justify-center gap-2 rounded-2xl bg-white border border-kerigma-skyDark/60 text-kerigma-blueDark text-sm font-semibold px-5 py-3 hover:bg-kerigma-sky transition shadow-soft"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Meus favoritos
+        </Link>
+      </section>
+
       {/* Devocional em destaque */}
-      <section className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 mt-12">
+      <section className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 mt-8">
         <article className="relative overflow-hidden rounded-3xl bg-white border border-kerigma-skyDark/60 shadow-soft">
           {today.cover && (
             <div className="relative h-48 md:h-64 overflow-hidden">
@@ -38,6 +52,9 @@ export default function DevocionalIndex() {
                 <span className="h-1.5 w-1.5 rounded-full bg-white animate-pulse" />
                 Hoje
               </span>
+              <div className="absolute top-4 right-4">
+                <FavoriteButton slug={today.slug} />
+              </div>
             </div>
           )}
           <div className="p-7 md:p-10">
@@ -65,6 +82,15 @@ export default function DevocionalIndex() {
               </p>
               <p className="mt-2 text-kerigma-ink italic">{today.prayer}</p>
             </div>
+
+            <div className="mt-6 flex items-center justify-between gap-3 flex-wrap">
+              <Link
+                href={`/devocional/${today.slug}`}
+                className="inline-flex items-center gap-2 rounded-full bg-kerigma-blueDark text-white text-sm font-semibold px-5 py-2.5 hover:bg-kerigma-ink transition"
+              >
+                Modo leitura completo →
+              </Link>
+            </div>
           </div>
         </article>
       </section>
@@ -84,32 +110,36 @@ export default function DevocionalIndex() {
 
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {previous.map((d) => (
-            <Link
+            <article
               key={d.slug}
-              href={`/devocional/${d.slug}`}
-              className="group rounded-2xl bg-white border border-kerigma-skyDark/60 p-5 shadow-soft hover:shadow-glow transition flex flex-col"
+              className="group rounded-2xl bg-white border border-kerigma-skyDark/60 p-5 shadow-soft hover:shadow-glow transition flex flex-col relative"
             >
-              <p className="text-xs uppercase tracking-wider text-kerigma-muted">
-                {d.date}
-              </p>
-              <h3 className="mt-2 text-lg font-semibold text-kerigma-ink group-hover:text-kerigma-blueDark transition">
-                {d.title}
-              </h3>
-              <p className="mt-2 text-xs italic text-kerigma-blueDark">
-                {d.versiculoRef}
-              </p>
-              <p className="mt-3 text-sm text-kerigma-muted flex-1">
-                {d.preview}
-              </p>
-              <span className="mt-4 inline-flex items-center text-sm font-semibold text-kerigma-blueDark">
-                Ler completo →
-              </span>
-            </Link>
+              <div className="absolute top-3 right-3">
+                <FavoriteButton slug={d.slug} size="sm" />
+              </div>
+              <Link href={`/devocional/${d.slug}`} className="flex-1 flex flex-col">
+                <p className="text-xs uppercase tracking-wider text-kerigma-muted">
+                  {d.date}
+                </p>
+                <h3 className="mt-2 text-lg font-semibold text-kerigma-ink group-hover:text-kerigma-blueDark transition pr-8">
+                  {d.title}
+                </h3>
+                <p className="mt-2 text-xs italic text-kerigma-blueDark">
+                  {d.versiculoRef}
+                </p>
+                <p className="mt-3 text-sm text-kerigma-muted flex-1">
+                  {d.preview}
+                </p>
+                <span className="mt-4 inline-flex items-center text-sm font-semibold text-kerigma-blueDark">
+                  Ler completo →
+                </span>
+              </Link>
+            </article>
           ))}
         </div>
       </section>
 
-      {/* CTA WhatsApp */}
+      {/* WhatsApp signup */}
       <section className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 mt-20">
         <div className="rounded-3xl bg-kerigma-blueDark text-white p-8 md:p-10 relative overflow-hidden shadow-glow">
           <div className="absolute -top-16 -right-16 h-48 w-48 rounded-full bg-kerigma-red/30 blur-3xl" />
@@ -122,20 +152,25 @@ export default function DevocionalIndex() {
               Receba todo dia no seu WhatsApp
             </h3>
             <p className="mt-3 text-white/80">
-              Sem spam, sem rede. Só uma palavra curta pra começar bem o dia.
+              Escolha o melhor horário e a gente entrega no seu celular.
             </p>
-            <form
-              className="mt-5 flex flex-col sm:flex-row gap-3"
-              action="#"
-              method="post"
-            >
+            <form className="mt-5 flex flex-col sm:flex-row gap-3" action="#">
               <input
                 type="tel"
                 inputMode="tel"
                 placeholder="Seu WhatsApp (com DDD)"
                 aria-label="Seu WhatsApp"
-                className="flex-1 rounded-full bg-white/15 border border-white/30 placeholder-white/60 text-white px-5 py-3 text-sm focus:outline-none focus:bg-white focus:text-kerigma-ink focus:placeholder-kerigma-muted transition"
+                className="flex-1 rounded-full bg-white/15 border border-white/30 placeholder-white/60 text-white px-5 py-3 text-sm focus:outline-none focus:bg-white focus:text-kerigma-ink"
               />
+              <select
+                aria-label="Horário preferido"
+                defaultValue="manha"
+                className="rounded-full bg-white/15 border border-white/30 text-white px-4 py-3 text-sm focus:outline-none"
+              >
+                <option value="manha" className="text-kerigma-ink">Manhã (6h)</option>
+                <option value="tarde" className="text-kerigma-ink">Tarde (13h)</option>
+                <option value="noite" className="text-kerigma-ink">Noite (20h)</option>
+              </select>
               <button
                 type="submit"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-kerigma-red text-white text-sm font-semibold px-6 py-3 hover:bg-kerigma-redDark transition"
@@ -149,6 +184,8 @@ export default function DevocionalIndex() {
           </div>
         </div>
       </section>
+
+      <div className="h-24" />
     </>
   );
 }
