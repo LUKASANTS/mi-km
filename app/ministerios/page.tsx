@@ -50,7 +50,7 @@ const MINISTRIES: Ministry[] = [
     ),
   },
   {
-    slug: "kart",
+    slug: "karth",
     name: "Kar't",
     tagline: "Teatro com propósito",
     description:
@@ -162,14 +162,17 @@ export default function MinisteriosPage() {
                     {m.description}
                   </p>
                   <div className="mt-6 flex items-center justify-between">
-                    <span className="text-xs text-kerigma-muted/80 uppercase tracking-wider">
-                      Quero participar
-                    </span>
                     <Link
-                      href="/contato"
+                      href={`/ministerios/${m.slug}`}
                       className="inline-flex items-center gap-1 text-sm font-semibold text-kerigma-blueDark hover:text-kerigma-blue"
                     >
-                      Fale conosco →
+                      Conhecer →
+                    </Link>
+                    <Link
+                      href="/contato"
+                      className="inline-flex items-center gap-1 text-xs text-kerigma-muted hover:text-kerigma-blueDark"
+                    >
+                      Falar conosco
                     </Link>
                   </div>
                 </div>
