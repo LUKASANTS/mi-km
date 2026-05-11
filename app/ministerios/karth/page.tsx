@@ -69,14 +69,14 @@ export default function KarthPage() {
         <div className="grid md:grid-cols-2 gap-8 items-center">
           <div>
             <p className="text-xs uppercase tracking-[0.18em] text-red-400 font-semibold">
-              Kar't
+              Kar&apos;t
             </p>
             <h2 className="mt-2 text-3xl md:text-4xl font-bold">
               Teatro como evangelho
             </h2>
             <p className="mt-3 text-white/75">
               Cenas que tocam onde palavras nem sempre alcançam. Há mais de 10
-              anos o Kar't usa o teatro como ferramenta de evangelismo, ensino e
+              anos o Kar&apos;t usa o teatro como ferramenta de evangelismo, ensino e
               expressão criativa da fé. Mais de {PECAS.length} produções no
               catálogo.
             </p>
